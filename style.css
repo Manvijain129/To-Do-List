@@ -1,0 +1,1118 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#6C63FF,#3F8EFC,#00C9A7);
+    background-size:300% 300%;
+    animation:bgAnimation 10s ease infinite;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+@keyframes bgAnimation{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+.container{
+
+    width:100%;
+    max-width:950px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+
+}
+
+/* ===========================
+        HEADER
+=========================== */
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+header h1{
+
+    color:#fff;
+
+    font-size:38px;
+
+    font-weight:700;
+
+}
+
+header h1 i{
+
+    color:#FFD43B;
+
+    margin-right:10px;
+
+}
+
+#themeToggle{
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:white;
+
+    font-size:22px;
+
+    transition:.3s;
+
+}
+
+#themeToggle:hover{
+
+    transform:rotate(20deg) scale(1.08);
+
+}
+
+/* ===========================
+      SEARCH BAR
+=========================== */
+
+.search-box{
+
+    background:white;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:15px 18px;
+
+    border-radius:12px;
+
+    margin-bottom:25px;
+
+}
+
+.search-box input{
+
+    border:none;
+
+    outline:none;
+
+    width:100%;
+
+    font-size:16px;
+
+}
+
+.search-box i{
+
+    color:#777;
+
+}
+
+/* ===========================
+        TASK INPUT
+=========================== */
+
+.task-input{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr auto;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+.task-input input,
+
+.task-input select{
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    padding:15px;
+
+    font-size:15px;
+
+}
+
+#addBtn{
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:15px 24px;
+
+    cursor:pointer;
+
+    color:white;
+
+    background:#6C63FF;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+#addBtn:hover{
+
+    background:#5848ff;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+        FILTER BUTTONS
+=========================== */
+
+.filters{
+
+    display:flex;
+
+    gap:15px;
+
+    justify-content:center;
+
+    margin-bottom:30px;
+
+}
+
+.filter-btn{
+
+    border:none;
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    background:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.filter-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.filter-btn.active{
+
+    background:#6C63FF;
+
+    color:white;
+
+}
+
+/* ===========================
+          STATS
+=========================== */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.card h2{
+
+    color:#6C63FF;
+
+    font-size:34px;
+
+}
+
+.card p{
+
+    margin-top:8px;
+
+    color:#777;
+
+}
+/* ===========================
+        PROGRESS BAR
+=========================== */
+
+.progress-container{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+.progress-bar{
+
+    flex:1;
+
+    height:16px;
+
+    background:#ddd;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(90deg,#6C63FF,#00C9A7);
+
+    transition:.5s;
+
+}
+
+#progressText{
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+        TASK LIST
+=========================== */
+
+#taskList{
+
+    list-style:none;
+
+}
+
+#taskList li{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    margin-bottom:18px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    transition:.3s;
+
+    animation:taskAnimation .4s ease;
+
+}
+
+@keyframes taskAnimation{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+#taskList li:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+/* ===========================
+        TASK CONTENT
+=========================== */
+
+.task-left{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+    flex:1;
+
+}
+
+.task-left input[type="checkbox"]{
+
+    transform:scale(1.3);
+
+    margin-top:5px;
+
+    cursor:pointer;
+
+}
+
+.task-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+.task-title{
+
+    font-size:17px;
+
+    font-weight:600;
+
+    color:#333;
+
+    word-break:break-word;
+
+}
+
+.completed{
+
+    text-decoration:line-through;
+
+    color:#999;
+
+}
+
+/* ===========================
+      TASK DETAILS
+=========================== */
+
+.task-meta{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+}
+
+.priority{
+
+    color:white;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.high{
+
+    background:#ff4d4d;
+
+}
+
+.medium{
+
+    background:#ffb100;
+
+}
+
+.low{
+
+    background:#00b894;
+
+}
+
+.category{
+
+    background:#ececec;
+
+    color:#444;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+}
+
+.due-date{
+
+    background:#E8F0FF;
+
+    color:#2457d6;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+}
+
+/* ===========================
+      TASK BUTTONS
+=========================== */
+
+.task-buttons{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-left:20px;
+
+}
+
+.edit-btn{
+
+    border:none;
+
+    background:#3498db;
+
+    color:white;
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.edit-btn:hover{
+
+    background:#217dbb;
+
+    transform:scale(1.1);
+
+}
+
+.delete-btn{
+
+    border:none;
+
+    background:#ff4d4d;
+
+    color:white;
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.delete-btn:hover{
+
+    background:#d63031;
+
+    transform:scale(1.1);
+
+}
+/* ===========================
+        EMPTY STATE
+=========================== */
+
+.empty-state{
+
+    text-align:center;
+
+    color:white;
+
+    margin:40px 0;
+
+    display:none;
+
+}
+
+.empty-state i{
+
+    font-size:80px;
+
+    margin-bottom:20px;
+
+    color:#FFD43B;
+
+}
+
+.empty-state h2{
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+}
+
+.empty-state p{
+
+    font-size:16px;
+
+    opacity:.9;
+
+}
+
+/* ===========================
+        BOTTOM BUTTONS
+=========================== */
+
+.bottom-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.bottom-buttons button{
+
+    border:none;
+
+    padding:14px 25px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+#clearCompleted{
+
+    background:#00b894;
+
+    color:white;
+
+}
+
+#clearCompleted:hover{
+
+    background:#009874;
+
+    transform:translateY(-3px);
+
+}
+
+#deleteAll{
+
+    background:#ff4d4d;
+
+    color:white;
+
+}
+
+#deleteAll:hover{
+
+    background:#d63031;
+
+    transform:translateY(-3px);
+
+}
+
+/* ===========================
+          TOAST
+=========================== */
+
+.toast{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    background:#333;
+
+    color:white;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    transition:.35s;
+
+    z-index:999;
+
+    font-weight:500;
+
+}
+
+.toast.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+/* ===========================
+          FOOTER
+=========================== */
+
+footer{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    color:white;
+
+    opacity:.85;
+
+    font-size:15px;
+
+}
+
+/* ===========================
+        DARK MODE
+=========================== */
+
+body.dark{
+
+    background:#121212;
+
+}
+
+body.dark .container{
+
+    background:rgba(30,30,30,.92);
+
+}
+
+body.dark header h1{
+
+    color:white;
+
+}
+
+body.dark .search-box,
+
+body.dark .task-input input,
+
+body.dark .task-input select,
+
+body.dark .card,
+
+body.dark #taskList li{
+
+    background:#262626;
+
+    color:white;
+
+}
+
+body.dark .task-title{
+
+    color:white;
+
+}
+
+body.dark .category{
+
+    background:#444;
+
+    color:white;
+
+}
+
+body.dark .due-date{
+
+    background:#3f4d6b;
+
+    color:#fff;
+
+}
+
+body.dark .filter-btn{
+
+    background:#333;
+
+    color:white;
+
+}
+
+body.dark .filter-btn.active{
+
+    background:#6C63FF;
+
+}
+
+body.dark .progress-bar{
+
+    background:#555;
+
+}
+
+body.dark footer{
+
+    color:#ddd;
+
+}
+
+body.dark .search-box i{
+
+    color:#bbb;
+
+}
+
+/* ===========================
+       SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ddd;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#6C63FF;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#574bff;
+
+}
+
+/* ===========================
+       RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+.task-input{
+
+grid-template-columns:1fr;
+
+}
+
+.stats{
+
+grid-template-columns:1fr;
+
+}
+
+.progress-container{
+
+flex-direction:column;
+
+align-items:stretch;
+
+}
+
+.task-buttons{
+
+margin-top:15px;
+
+margin-left:0;
+
+}
+
+#taskList li{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:15px;
+
+}
+
+header h1{
+
+font-size:30px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.container{
+
+padding:20px;
+
+}
+
+header{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.search-box{
+
+padding:12px;
+
+}
+
+.task-input input,
+
+.task-input select{
+
+font-size:14px;
+
+}
+
+.bottom-buttons{
+
+flex-direction:column;
+
+}
+
+.bottom-buttons button{
+
+width:100%;
+
+}
+
+.card h2{
+
+font-size:28px;
+
+}
+
+.empty-state i{
+
+font-size:60px;
+
+}
+
+.empty-state h2{
+
+font-size:24px;
+
+}
+
+}
+
+/* ===========================
+       EXTRA ANIMATIONS
+=========================== */
+
+button{
+
+transition:.3s ease;
+
+}
+
+button:active{
+
+transform:scale(.95);
+
+}
+
+input,
+
+select{
+
+transition:.3s;
+
+}
+
+input:focus,
+
+select:focus{
+
+box-shadow:0 0 0 3px rgba(108,99,255,.25);
+
+}
+
+.card,
+
+#taskList li{
+
+transition:all .3s ease;
+
+}
+
+.fade{
+
+animation:fade .4s ease;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(10px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.rotate{
+
+animation:rotate .5s;
+
+}
+
+@keyframes rotate{
+
+0%{
+
+transform:rotate(0deg);
+
+}
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
